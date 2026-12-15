@@ -1,4 +1,4 @@
-package com.neoforge.generator.detection
+package com.fastdatagen.generator.detection
 
 data class NeoForgeProjectInfo(
     val isNeoForge: Boolean,

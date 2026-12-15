@@ -1,4 +1,4 @@
-package com.neoforge.generator.ui.wizard
+package com.fastdatagen.generator.ui.wizard
 
 enum class BlockWizardStep {
     GENERAL,

@@ -1,5 +1,5 @@
 <idea-plugin>
-    <id>com.neoforge.generator</id>
+    <id>com.fastdatagen.generator</id>
     <name>NeoForge Generator</name>
 
     <vendor>NeoForge Generator</vendor>
@@ -15,7 +15,7 @@
     <actions>
         <action
                 id="NeoForgeGenerator.GenerateResource"
-                class="com.neoforge.generator.actions.GenerateResourceAction"
+                class="com.fastdatagen.generator.actions.GenerateResourceAction"
                 text="Generate NeoForge Resource"
                 description="Generate a Minecraft resource">
 
@@ -24,5 +24,15 @@
                     anchor="last"/>
         </action>
     </actions>
+
+    <extensions defaultExtensionNs="com.intellij">
+
+        <toolWindow
+                id="NeoForge Generator"
+                anchor="left"
+                icon="/assets/icons/icon.svg"
+                factoryClass="com.fastdatagen.generator.windows.TestWindow"/>
+
+    </extensions>
 
 </idea-plugin>

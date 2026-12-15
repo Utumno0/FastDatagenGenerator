@@ -1,4 +1,4 @@
-package com.neoforge.generator.ui.wizard
+package com.fastdatagen.generator.ui.wizard
 
 data class BlockWizardData(
     var blockName: String = "",

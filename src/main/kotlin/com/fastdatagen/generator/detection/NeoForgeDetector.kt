@@ -1,4 +1,4 @@
-package com.neoforge.generator.detection
+package com.fastdatagen.generator.detection
 
 import com.intellij.openapi.project.Project
 import java.io.File

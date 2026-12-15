@@ -1,4 +1,4 @@
-package com.neoforge.generator.ui.wizard
+package com.fastdatagen.generator.ui.wizard
 
 import com.intellij.openapi.project.Project
 import com.intellij.openapi.ui.DialogWrapper
@@ -6,7 +6,6 @@ import com.intellij.ui.components.JBTextField
 import javax.swing.*
 import com.intellij.openapi.ui.Messages
 import javax.swing.filechooser.FileNameExtensionFilter
-import java.io.File
 import javax.imageio.ImageIO
 import java.awt.Image
 import java.awt.event.ActionEvent

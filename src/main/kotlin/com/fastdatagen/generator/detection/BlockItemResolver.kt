@@ -1,4 +1,4 @@
-package com.neoforge.generator.detection
+package com.fastdatagen.generator.detection
 
 import com.intellij.ide.highlighter.JavaFileType
 import com.intellij.openapi.project.Project
